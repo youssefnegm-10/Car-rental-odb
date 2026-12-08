@@ -3,9 +3,10 @@
 IS421 - Object Oriented Database project (car rental website).
 
 **Student(s):**
-- Youssef Ashraf Talaat Negm (G2)
-- Youssef Osama Ibrahim (G2)
-- Mohamed Mostafa Kamal (G2)
+- Youssef Ashraf Talaat Negm (G2) 105572
+- Youssef Osama Ibrahim (G2) 107322
+- Mohamed Mostafa Kamal (G2) 108769
+- korolos Ibrahim magdy (G2) 104405
 
 Entities: Car, Customer, Rental
 
